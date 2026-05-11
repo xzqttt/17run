@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pt
+.DS_Store
+portrait_output/
+portrait_output_yolo/

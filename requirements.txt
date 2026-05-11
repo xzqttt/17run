@@ -1,0 +1,4 @@
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+# 高质量多人检测 + 实例分割（首次运行会下载 yolov8n-seg.pt；体积含 PyTorch 较大）
+ultralytics>=8.1.0
